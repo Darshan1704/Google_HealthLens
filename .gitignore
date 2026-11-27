@@ -16,6 +16,9 @@ frontend/dist/
 node_modules/
 
 # Runtime temporary uploads & local session cache
+.local_sessions/
 backend/uploads/
 backend/.local_sessions/
+backend/.local_users.json
+backend/.local_auth_secret
 *.log
