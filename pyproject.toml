@@ -1,0 +1,9 @@
+[project]
+name = "healthlens"
+version = "1.0.0"
+description = "HealthLens & HealthLens Voice — Clinical Report Interpreter & Pre-Visit Planner"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
